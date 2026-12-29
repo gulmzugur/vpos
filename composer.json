@@ -1,0 +1,59 @@
+{
+    "name": "squirtle/vpos",
+    "description": "Türkiye için PHP sanal POS kütüphanesi. Banka ve ödeme kuruluşları için 3D Secure, taksit, iade, ödeme bağlantısı ve havale/EFT entegrasyonu.",
+    "type": "library",
+    "keywords": [
+        "php",
+        "vpos",
+        "sanal-pos",
+        "virtual-pos",
+        "payment-gateway",
+        "turkey",
+        "3d-secure",
+        "taksit",
+        "havale",
+        "eft",
+        "nestpay",
+        "paytr",
+        "iyzico",
+        "garanti",
+        "akbank",
+        "craftgate"
+    ],
+    "homepage": "https://github.com/gulmzugur/vpos",
+    "support": {
+        "issues": "https://github.com/gulmzugur/vpos/issues",
+        "source": "https://github.com/gulmzugur/vpos"
+    },
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Vpos\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Vpos\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "security": "phpunit --group security",
+        "analyse": "phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
